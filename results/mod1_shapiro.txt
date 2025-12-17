@@ -1,0 +1,6 @@
+
+	Shapiro-Wilk normality test
+
+data:  residuals(mod1) %>% sample(5000, replace = FALSE)
+W = 0.89618, p-value < 2.2e-16
+

@@ -1,0 +1,41 @@
+Category,.y.,group1,group2,n1,n2,p,p.signif,p.adj,p.adj.signif
+BUSINESS,logInstalls,Everyone,Everyone 10+,404,1,0.456,ns,0.734,ns
+BUSINESS,logInstalls,Everyone,Mature 17+,404,1,0.163,ns,0.489,ns
+BUSINESS,logInstalls,Everyone 10+,Mature 17+,1,1,0.645,ns,0.774,ns
+BUSINESS,logInstalls,Everyone,Teen,404,13,0.016,*,0.0962,ns
+BUSINESS,logInstalls,Everyone 10+,Teen,1,13,0.949,ns,0.949,ns
+BUSINESS,logInstalls,Mature 17+,Teen,1,13,0.489,ns,0.734,ns
+FAMILY,logInstalls,Everyone,Everyone 10+,1471,123,3.99e-15,****,3.99e-14,****
+FAMILY,logInstalls,Everyone,Mature 17+,1471,50,0.981,ns,0.981,ns
+FAMILY,logInstalls,Everyone 10+,Mature 17+,123,50,1.08e-5,****,3.6e-5,****
+FAMILY,logInstalls,Everyone,Teen,1471,261,8.54e-9,****,4.27e-8,****
+FAMILY,logInstalls,Everyone 10+,Teen,123,261,0.00119,**,0.00298,**
+FAMILY,logInstalls,Mature 17+,Teen,50,261,0.0127,*,0.0254,*
+FAMILY,logInstalls,Everyone,Unrated,1471,1,0.311,ns,0.349,ns
+FAMILY,logInstalls,Everyone 10+,Unrated,123,1,0.0804,ns,0.134,ns
+FAMILY,logInstalls,Mature 17+,Unrated,50,1,0.314,ns,0.349,ns
+FAMILY,logInstalls,Teen,Unrated,261,1,0.162,ns,0.231,ns
+GAME,logInstalls,Everyone,Everyone 10+,494,106,3.33e-4,***,0.002,**
+GAME,logInstalls,Everyone,Mature 17+,494,65,0.0567,ns,0.113,ns
+GAME,logInstalls,Everyone 10+,Mature 17+,106,65,0.396,ns,0.476,ns
+GAME,logInstalls,Everyone,Teen,494,295,0.00178,**,0.00533,**
+GAME,logInstalls,Everyone 10+,Teen,106,295,0.172,ns,0.258,ns
+GAME,logInstalls,Mature 17+,Teen,65,295,0.877,ns,0.877,ns
+MEDICAL,logInstalls,Everyone,Everyone 10+,377,8,0.899,ns,0.938,ns
+MEDICAL,logInstalls,Everyone,Mature 17+,377,5,0.7,ns,0.938,ns
+MEDICAL,logInstalls,Everyone 10+,Mature 17+,8,5,0.701,ns,0.938,ns
+MEDICAL,logInstalls,Everyone,Teen,377,5,0.621,ns,0.938,ns
+MEDICAL,logInstalls,Everyone 10+,Teen,8,5,0.638,ns,0.938,ns
+MEDICAL,logInstalls,Mature 17+,Teen,5,5,0.938,ns,0.938,ns
+PERSONALIZATION,logInstalls,Everyone,Everyone 10+,310,5,0.12,ns,0.18,ns
+PERSONALIZATION,logInstalls,Everyone,Mature 17+,310,9,0.602,ns,0.602,ns
+PERSONALIZATION,logInstalls,Everyone 10+,Mature 17+,5,9,0.116,ns,0.18,ns
+PERSONALIZATION,logInstalls,Everyone,Teen,310,51,2.72e-4,***,0.00163,**
+PERSONALIZATION,logInstalls,Everyone 10+,Teen,5,51,0.00761,**,0.0228,*
+PERSONALIZATION,logInstalls,Mature 17+,Teen,9,51,0.295,ns,0.354,ns
+TOOLS,logInstalls,Everyone,Mature 17+,821,2,0.178,ns,0.553,ns
+TOOLS,logInstalls,Everyone,Teen,821,5,0.727,ns,0.978,ns
+TOOLS,logInstalls,Mature 17+,Teen,2,5,0.184,ns,0.553,ns
+TOOLS,logInstalls,Everyone,Unrated,821,1,0.978,ns,0.978,ns
+TOOLS,logInstalls,Mature 17+,Unrated,2,1,0.423,ns,0.845,ns
+TOOLS,logInstalls,Teen,Unrated,5,1,0.907,ns,0.978,ns

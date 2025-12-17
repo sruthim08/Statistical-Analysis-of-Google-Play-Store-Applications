@@ -1,0 +1,7 @@
+                         Df Sum Sq Mean Sq F value   Pr(>F)    
+Category                  5  13355  2671.0 163.378  < 2e-16 ***
+ContentRating             4   1126   281.4  17.212 4.99e-14 ***
+Category:ContentRating   15   1090    72.7   4.444 2.02e-08 ***
+Residuals              4859  79437    16.3                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

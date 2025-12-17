@@ -1,0 +1,24 @@
+
+Call:
+lm(formula = Rating ~ logReviews + logInstalls + Size_MB + Price_num + 
+    Type, data = df_reg)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-3.3747 -0.1973  0.0694  0.3156  1.3440 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  4.6163833  0.0306506 150.613   <2e-16 ***
+logReviews   0.1670920  0.0059324  28.166   <2e-16 ***
+logInstalls -0.1476451  0.0059148 -24.962   <2e-16 ***
+Size_MB     -0.0003762  0.0002927  -1.285   0.1988    
+Price_num   -0.0008971  0.0003539  -2.535   0.0113 *  
+TypePaid    -0.0589905  0.0260038  -2.269   0.0233 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.526 on 7082 degrees of freedom
+Multiple R-squared:  0.1105,	Adjusted R-squared:  0.1099 
+F-statistic:   176 on 5 and 7082 DF,  p-value: < 2.2e-16
+
